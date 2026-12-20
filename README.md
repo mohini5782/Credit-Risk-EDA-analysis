@@ -40,3 +40,8 @@ python plot.py
 ```
 
 For the full analysis, follow the [local data instructions](data/README.md), then run `python analyze.py` followed by `python plot.py`. The notebook uses the same scripts. This portfolio edition focuses on repayment outcomes and omits raw case-study records and lecture materials.
+
+<img width="1200" height="405" alt="history" src="https://github.com/user-attachments/assets/cbbbe56c-66f7-480d-b280-e078d063ff22" />
+
+<img width="1200" height="405" alt="NAME_CONTRACT_TYPE" src="https://github.com/user-attachments/assets/5f6a78e2-7ee0-49d3-8587-f41d4e6d58a3" />
+
