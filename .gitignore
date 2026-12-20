@@ -1,0 +1,5 @@
+data/*
+!data/README.md
+*.zip
+.ipynb_checkpoints/
+__pycache__/
